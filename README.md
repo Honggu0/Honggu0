@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=210&section=header&text=Hi%2C%20I'm%20Honggu0&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Agent%20Builder%20%7C%20Multi-Agent%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=210&section=header&text=Hi%2C%20I%20am%20Honggu0&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Agent%20Builder%20%7C%20Multi-Agent%20and%20Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Header Banner" />
 </p>
 
 <p align="center">
@@ -10,12 +10,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Honggu0&label=Profile%20Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
-  <a href="https://github.com/Honggu0?tab=repositories">
-    <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20RAG-6366f1?style=flat-square&logo=github&logoColor=white" alt="Focus" />
-  </a>
-  <a href="https://Honggu0.github.io">
-    <img src="https://img.shields.io/badge/Web-Honggu0.github.io-06b6d4?style=flat-square&logo=github&logoColor=white" alt="Website" />
-  </a>
+  <a href="https://github.com/Honggu0?tab=repositories"><img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20RAG-6366f1?style=flat-square&logo=github&logoColor=white" alt="Focus" /></a>
+  <a href="https://Honggu0.github.io"><img src="https://img.shields.io/badge/Web-Honggu0.github.io-06b6d4?style=flat-square&logo=github&logoColor=white" alt="Website" /></a>
 </p>
 
 ---
@@ -52,8 +48,8 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Honggu0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Honggu0's GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Honggu0&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="180" src="./profile/stats.svg" alt="Honggu0's GitHub Stats" />
+  <img height="180" src="./profile/top-langs.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
